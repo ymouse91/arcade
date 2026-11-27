@@ -3,6 +3,33 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "drone",
+      "name": "Drone",
+      "goal": "Paikanna kuusi kadonnutta droonia niiden lähettämien viestien perusteella. Ratkaise valmiita raportteja tai arvo uusia neljällä vaikeustasolla.",
+      "tags": ["pulmapeli", "päättely", "yksinpeli", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/drone/peli/",
+      "manifestUrl": "https://ymouse91.github.io/drone/peli/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/drone/icons/icon-192.png"
+    },
+    {
+      "id": "drone-raportti",
+      "name": "Drone: raporttigeneraattori",
+      "goal": "Arvo ja tulosta uusia raportteja fyysiseen Drone-lautapeliin neljällä vaikeustasolla ja tarkista ratkaisut avainkoodeilla.",
+      "tags": ["työkalu", "lautapeli", "haastegeneraattori"],
+      "startUrl": "https://ymouse91.github.io/drone-raportti/",
+      "manifestUrl": "https://ymouse91.github.io/drone-raportti/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/drone-raportti/icons/icon-192.png"
+    },
+    {
+      "id": "escargo",
+      "name": "Etanaralli",
+      "goal": "Escar-GO!-lautapelin pohjalta tehty noppakilpailu 2–6 pelaajalle: etene radalla, hallitse riskiä ja pelaa samalla laitteella ihmisiä tai AI:ta vastaan.",
+      "tags": ["noppapeli", "moninpeli", "ai-vastustaja", "ipad/pc", "escargo"],
+      "startUrl": "https://ymouse91.github.io/escargo/",
+      "manifestUrl": "https://ymouse91.github.io/escargo/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/escargo/assets/icon-192.png"
+    },
+    {
       "id": "ruuhka",
       "name": "Ruuhka",
       "goal": "Neljän pelaajan Ruuhka-lautapeli kahdella pelitasolla: pelaa samalla laitteella muita pelaajia tai AI-vastustajia vastaan.",
