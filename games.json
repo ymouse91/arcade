@@ -3,6 +3,24 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "crown",
+      "name": "Crown",
+      "goal": "Crooked Crown -korttipelin selainversio 3–6 pelaajalle: pelaa samalla laitteella muiden ihmisten tai AI-vastustajien kanssa.",
+      "tags": ["korttipeli", "moninpeli", "ai-vastustaja", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/crown/",
+      "manifestUrl": "https://ymouse91.github.io/crown/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/crown/icon-192.png"
+    },
+    {
+      "id": "murha",
+      "name": "Murha!",
+      "goal": "Ratkaise suomenkielinen murhamysteeri vihjeiden avulla yksin tai 2–4 etsivän kilpailuna samalla laitteella.",
+      "tags": ["päättely", "pulmapeli", "yksinpeli", "moninpeli", "suomen kieli"],
+      "startUrl": "https://ymouse91.github.io/murha/",
+      "manifestUrl": "https://ymouse91.github.io/murha/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/murha/icons/icon-192.png"
+    },
+    {
       "id": "drone",
       "name": "Drone",
       "goal": "Paikanna kuusi kadonnutta droonia niiden lähettämien viestien perusteella. Ratkaise valmiita raportteja tai arvo uusia neljällä vaikeustasolla.",
