@@ -3,6 +3,33 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "express",
+      "name": "Express Courier",
+      "goal": "Kuljeta jokainen laatikko ulos samanvärisellä autolla: siirrä autoja, vaihda laatikoita lavalta toiselle ja ratkaise tasot.",
+      "tags": ["liukupulma", "yksinpeli", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/express/",
+      "manifestUrl": "https://ymouse91.github.io/express/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/express/icon192.png"
+    },
+    {
+      "id": "lairs",
+      "name": "LAIRS",
+      "goal": "Rakenna ja tutki luolastoja, vältä vaaroja ja kerää aarteita yksin, AI-vastustajaa tai toista pelaajaa vastaan.",
+      "tags": ["lautapeli", "luolastopeli", "yksinpeli", "kaksinpeli", "ai-vastustaja", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/lairs/",
+      "manifestUrl": "https://ymouse91.github.io/lairs/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/lairs/icon-192.png"
+    },
+    {
+      "id": "totem",
+      "name": "Totem",
+      "goal": "Vie kaikki toteemisi vastakkaiselle reunalle ennen muita ja vaihda estesymbolia erikoisruuduissa. Pelaa 2–4 pelaajalla samalla laitteella.",
+      "tags": ["lautapeli", "moninpeli", "ai-vastustaja", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/totem/",
+      "manifestUrl": "https://ymouse91.github.io/totem/app.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/totem/192.png"
+    },
+    {
       "id": "crown",
       "name": "Crown",
       "goal": "Crooked Crown -korttipelin selainversio 3–6 pelaajalle: pelaa samalla laitteella muiden ihmisten tai AI-vastustajien kanssa.",
