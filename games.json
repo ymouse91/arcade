@@ -3,6 +3,15 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "vahingonilo",
+      "name": "Vahingonilo",
+      "goal": "Tikkikorttipeli 3–5 pelaajalle: tavoittele toiseksi suurinta korttia, kerää pisteitä ja vältä 40 pisteen rajan ylittämistä.",
+      "tags": ["korttipeli", "tikkipeli", "moninpeli", "ai-vastustaja", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/vahingonilo/",
+      "manifestUrl": "https://ymouse91.github.io/vahingonilo/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/vahingonilo/icon-192.png"
+    },
+    {
       "id": "mindup",
       "name": "Mind Up!",
       "goal": "Kolmen kierroksen korttipeli 3–6 pelaajalle: pelaa numerokortteja, kerää pöydästä kortteja värisarakkeisiin ja tavoittele eniten pisteitä.",

@@ -1,4 +1,4 @@
-const CACHE = "arcade-v41";
+const CACHE = "arcade-v42";
 const ASSETS = [
   "./",
   "./index.html",
