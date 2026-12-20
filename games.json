@@ -3,6 +3,24 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "mindup",
+      "name": "Mind Up!",
+      "goal": "Kolmen kierroksen korttipeli 3–6 pelaajalle: pelaa numerokortteja, kerää pöydästä kortteja värisarakkeisiin ja tavoittele eniten pisteitä.",
+      "tags": ["korttipeli", "moninpeli", "ai-vastustaja", "ipad/pc"],
+      "startUrl": "https://ymouse91.github.io/mindup/",
+      "manifestUrl": "https://ymouse91.github.io/mindup/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/mindup/192.png"
+    },
+    {
+      "id": "revontulet",
+      "name": "Revontulet",
+      "goal": "Korttikaksintaistelu tietokonetta vastaan: pelaa kortteja hyökkäys- tai puolustusasentoon, käytä niiden kykyjä ja voita ottelu.",
+      "tags": ["korttipeli", "yksinpeli", "ai-vastustaja"],
+      "startUrl": "https://ymouse91.github.io/revontulet/",
+      "manifestUrl": "https://ymouse91.github.io/revontulet/app.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/revontulet/192.png"
+    },
+    {
       "id": "express",
       "name": "Express Courier",
       "goal": "Kuljeta jokainen laatikko ulos samanvärisellä autolla: siirrä autoja, vaihda laatikoita lavalta toiselle ja ratkaise tasot.",
