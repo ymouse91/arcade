@@ -3,6 +3,24 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "mahjong",
+      "name": "Mahjong",
+      "goal": "Pelaa Hongkong- tai Zung Jung -mahjongia tietokonetta vastaan tai tyhjennä pasianssipöytä poistamalla vapaita laattapareja.",
+      "tags": ["laattapeli", "lautapeli", "yksinpeli", "ai-vastustaja"],
+      "startUrl": "https://ymouse91.github.io/mahjong/",
+      "manifestUrl": "https://ymouse91.github.io/mahjong/manifest.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/mahjong/icon-192.png"
+    },
+    {
+      "id": "nollaysi",
+      "name": "Nollaysi",
+      "goal": "Pinoa numeropaloja 0–9 ja sijoita suuret numerot mahdollisimman korkealle. Verkkomoninpeli vaatii oman palvelimen.",
+      "tags": ["lautapeli", "asettelupeli", "numerot", "yksinpeli", "moninpeli", "ai-vastustaja"],
+      "startUrl": "https://ymouse91.github.io/nollaysi/",
+      "manifestUrl": "https://ymouse91.github.io/nollaysi/app.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/nollaysi/192.png"
+    },
+    {
       "id": "vahingonilo",
       "name": "Vahingonilo",
       "goal": "Tikkikorttipeli 3–5 pelaajalle: tavoittele toiseksi suurinta korttia, kerää pisteitä ja vältä 40 pisteen rajan ylittämistä.",
