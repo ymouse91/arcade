@@ -18,7 +18,7 @@ function installHintText(){
 }
 
 async function fetchJSON(url){
-  const r = await fetch(url, { cache: "no-cache" });
+  const r = await fetch(url, { cache: "no-store" });
   if(!r.ok) throw new Error(`Fetch failed: ${url}`);
   return await r.json();
 }
@@ -133,11 +133,15 @@ function render(){
 }
 
 async function load(){
-  const data = await fetchJSON("./games.json");
+  // Vaihtuva osoite ohittaa myös julkaisupalvelun vanhan pelilistan.
+  const data = await fetchJSON(`./games.json?t=${Date.now()}`);
   el("#title").textContent = data.title || "PWA-pelit";
   el("#subtitle").textContent = data.subtitle || "";
 
   state.games = Array.isArray(data.games) ? data.games : [];
+
+  buildTagOptions(state.games);
+  render();
 
   // Yritä hakea iconit pelien manifesteista (jos polut oikein)
   await Promise.allSettled(state.games.map(async g=>{
@@ -149,8 +153,6 @@ async function load(){
       }
     }
   }));
-
-  buildTagOptions(state.games);
   render();
 }
 
@@ -168,9 +170,9 @@ function wire(){
 async function boot(){
   wire();
 
-  // Hubin oma service worker (offline hubi)
+  // Korvaa myös aiemmin asennetun hubin offline-versio.
   if("serviceWorker" in navigator){
-    try{ await navigator.serviceWorker.register("./sw.js"); }catch{}
+    navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).catch(console.warn);
   }
 
   // asennusohje näkyviin heti (ei pakollinen)
@@ -178,7 +180,12 @@ async function boot(){
   el("#hintBody").textContent = installHintText();
   hint.hidden = false;
 
-  await load();
+  try {
+    await load();
+  } catch (error) {
+    console.error(error);
+    el("#subtitle").textContent = "Pelilistan lataus epäonnistui. Tarkista verkkoyhteys ja lataa sivu uudelleen.";
+  }
 }
 
 boot();

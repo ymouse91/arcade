@@ -1,43 +1,25 @@
-const CACHE = "arcade-v44";
-const ASSETS = [
-  "./",
-  "./index.html",
-  "./games.json",
-  "./styles.css",
-  "./app.js",
-  "./manifest.webmanifest",
-  "./icon192.png",
-];
-
-self.addEventListener("install", (e)=>{
-  e.waitUntil((async ()=>{
-    const c = await caches.open(CACHE);
-    await c.addAll(ASSETS);
-    self.skipWaiting();
-  })());
+// Arcade on lataushubi. Jätä samalla palvelimella olevien pelien välimuistit rauhaan.
+self.addEventListener("install", event => {
+  event.waitUntil(self.skipWaiting());
 });
 
-self.addEventListener("activate", (e)=>{
-  e.waitUntil((async ()=>{
-    const keys = await caches.keys();
-    await Promise.all(keys.map(k => (k === CACHE) ? null : caches.delete(k)));
-    self.clients.claim();
-  })());
-});
+self.addEventListener("activate", event => {
+  event.waitUntil((async () => {
+    const oldCaches = (await caches.keys()).filter(key => /^arcade-v\d+$/.test(key));
+    await Promise.all(oldCaches.map(key => caches.delete(key)));
+    await self.clients.claim();
 
-self.addEventListener("fetch", (e)=>{
-  const req = e.request;
-  e.respondWith((async ()=>{
-    const cached = await caches.match(req);
-    if(cached) return cached;
-
-    try{
-      const fresh = await fetch(req);
-      return fresh;
-    }catch{
-      // offline fallback: yritä etusivu
-      const fallback = await caches.match("./index.html");
-      return fallback || new Response("Offline", { status: 200, headers: { "Content-Type":"text/plain" } });
+    // Päivitä vanhasta offline-versiosta avatut ikkunat kerran.
+    if (oldCaches.length) {
+      const windows = await self.clients.matchAll({ type: "window" });
+      await Promise.allSettled(windows.map(client => client.navigate(client.url)));
     }
   })());
+});
+
+self.addEventListener("fetch", event => {
+  const request = event.request;
+  if (request.method === "GET" && request.url.startsWith(self.registration.scope)) {
+    event.respondWith(fetch(request, { cache: "no-store" }));
+  }
 });
