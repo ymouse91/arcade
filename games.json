@@ -3,6 +3,15 @@
   "subtitle": "Avaa peli tai asenna se aloitusnäyttöön.",
   "games": [
     {
+      "id": "polku",
+      "name": "Polku",
+      "goal": "Jatka polkua kortin väreillä ja kerää pisteitä numeroruuduista. Pelaa Traxxia yksin tai 2–4 pelaajan kesken kotiverkossa omalla pelipalvelimella.",
+      "tags": ["reitinrakennus", "yksinpeli", "moninpeli"],
+      "startUrl": "https://ymouse91.github.io/polku/",
+      "manifestUrl": "https://ymouse91.github.io/polku/app.webmanifest",
+      "iconFallback": "https://ymouse91.github.io/polku/icon192.png"
+    },
+    {
       "id": "mahjong",
       "name": "Mahjong",
       "goal": "Pelaa Hongkong- tai Zung Jung -mahjongia tietokonetta vastaan tai tyhjennä pasianssipöytä poistamalla vapaita laattapareja.",
